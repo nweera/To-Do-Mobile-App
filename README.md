@@ -63,7 +63,7 @@ A modern Flutter to-do application that demonstrates best practices in mobile ap
 - Empty state with helpful message
 - Bottom input bar for quick task entry
 - Date picker integration
-- Smooth animations and transitions
+- Smooth transitions
 
 ---
 
@@ -253,7 +253,6 @@ This app uses **instant notifications** rather than scheduled notifications due 
 - ✅ **Reliability**: Works without special permissions
 - ✅ **Simplicity**: No complex alarm scheduling
 - ✅ **Immediate feedback**: Users know their action was successful
-- ✅ **Cross-platform**: Works identically on Android and iOS
 
 ### Notification Types
 
@@ -304,7 +303,7 @@ Add to `android/app/src/main/AndroidManifest.xml`:
 
 ```
 ✅ Add task without date
-✅Add task with date
+✅ Add task with date
 ✅ Edit task title
 ✅ Edit task date
 ✅ Mark task as complete
@@ -316,8 +315,8 @@ Add to `android/app/src/main/AndroidManifest.xml`:
 
 ## 👤 Authors
 
-**Nour Yaakoub**
-**Eya Ben Ismail**
+**Nour Yaakoub** &
+**Eya Ben Ismail** &
 **Ikram Kalkoul**
 
 
